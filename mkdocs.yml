@@ -1,0 +1,11 @@
+site_name: ALHAIRTH NASSER 的个人主页
+site_url: https://aannxx501-bit.github.io/Lab4-2024130115-pages/
+theme:
+  name: material
+  language: zh
+
+nav:
+  - 首页: index.md
+  - 开源实践经历: research.md
+  - 课程项目经历: projects.md
+  - 技能: skills.md
