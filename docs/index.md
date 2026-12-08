@@ -15,3 +15,7 @@
 - 🔬 [开源实践经历](research.md)
 - 💻 [课程项目经历](projects.md)
 - 🛠️ [技能](skills.md)
+
+---
+
+*本页面由 MkDocs 生成，并通过 GitHub Actions 自动部署到 GitHub Pages。*
